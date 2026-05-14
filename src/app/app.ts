@@ -1,10 +1,15 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { ListeContacts } from './liste-contacts/liste-contacts';
+
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
+  imports: [ListeContacts],
+  template: `
+    <app-liste-contacts/>
+    
+  `,
   styleUrl: './app.css'
 })
 export class App {
